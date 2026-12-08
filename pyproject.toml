@@ -1,0 +1,8 @@
+[project]
+name = "sec19-promptcache-hit-memory"
+version = "0.1.0"
+description = "Prompt prefix cache trading hit rate against serialized key bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
